@@ -1,0 +1,516 @@
+claim_id,member_id,claim_type,service_date,provider,code,billed_amount,allowed_amount,status
+C10000,M1035,pharmacy,2026-10-12,"Cunningham, Stewart and Green Pharmacy",55111065401,81.83,73.65,paid
+C10001,M1013,pharmacy,2026-02-05,Newton and Sons Pharmacy,72603028801,16.59,14.93,denied
+C10002,M1004,pharmacy,2026-11-12,Suarez LLC Pharmacy,16714086601,29.93,26.94,paid
+C10003,M1064,pharmacy,2026-11-07,Smith PLC Pharmacy,00074707090,46.17,41.55,denied
+C10004,M1069,pharmacy,2026-03-19,Smith PLC Pharmacy,31722030525,21.29,19.16,pending
+C10005,M1035,medical,2026-10-22,"Wright, Garcia and Deleon Clinic",93000,24.15,21.74,paid
+C10006,M1054,pharmacy,2026-06-14,"Brewer, Bryant and Hickman Pharmacy",00002150680,18229.86,16406.87,paid
+C10007,M1043,pharmacy,2026-04-18,Smith PLC Pharmacy,70710175706,243.97,219.57,paid
+C10008,M1045,medical,2026-10-15,Williams-Cook Clinic,80053,13.92,12.53,paid
+C10009,M1005,pharmacy,2026-03-21,Campbell-Clark Pharmacy,62332054505,231.86,208.67,pending
+C10010,M1048,pharmacy,2026-01-05,Wagner-King Pharmacy,31722024530,39.55,35.6,paid
+C10011,M1079,pharmacy,2026-03-08,Harris-Walters Pharmacy,31722089530,40.41,36.37,paid
+C10012,M1008,pharmacy,2026-04-27,Newton and Sons Pharmacy,70710147206,20.53,18.48,paid
+C10013,M1037,pharmacy,2026-11-09,Campbell-Clark Pharmacy,72603081501,172.32,155.09,paid
+C10014,M1012,pharmacy,2026-12-16,Harris-Walters Pharmacy,72603081501,25.64,23.08,pending
+C10015,M1046,pharmacy,2026-04-09,"Garcia, Humphrey and Baker Pharmacy",00527258037,88.22,79.4,paid
+C10016,M1034,pharmacy,2026-08-19,Smith PLC Pharmacy,00591350904,263.15,236.83,paid
+C10017,M1068,pharmacy,2026-05-23,"Brewer, Bryant and Hickman Pharmacy",43598085130,33.4,30.06,paid
+C10018,M1034,pharmacy,2026-12-22,Suarez LLC Pharmacy,67457042612,22.46,20.21,denied
+C10019,M1007,pharmacy,2026-07-12,Anderson-Bailey Pharmacy,51285012570,238.53,214.68,paid
+C10020,M1040,pharmacy,2026-12-06,Campbell-Clark Pharmacy,17772010130,460.62,414.56,pending
+C10021,M1072,pharmacy,2026-02-08,Smith PLC Pharmacy,00069131110,6773.56,6096.2,paid
+C10022,M1050,pharmacy,2026-12-18,Moore-Bass Pharmacy,00527258037,86.46,77.81,pending
+C10023,M1031,medical,2026-03-03,Walsh LLC Clinic,80053,14.14,12.73,denied
+C10024,M1074,pharmacy,2026-12-15,Newton and Sons Pharmacy,16714086601,34.31,30.88,pending
+C10025,M1046,pharmacy,2026-04-04,Suarez LLC Pharmacy,64661065030,156.96,141.26,paid
+C10026,M1065,pharmacy,2026-02-05,"Brewer, Bryant and Hickman Pharmacy",66887000105,136.05,122.44,pending
+C10027,M1014,medical,2026-06-05,Davis Group Clinic,73721,278.18,250.36,paid
+C10028,M1054,pharmacy,2026-09-20,Campbell-Clark Pharmacy,31722024530,40.57,36.51,denied
+C10029,M1076,pharmacy,2026-04-21,Suarez LLC Pharmacy,67457042612,21.75,19.58,pending
+C10030,M1001,pharmacy,2026-08-06,"Turner, Riggs and Roman Pharmacy",00002248480,16709.62,15038.66,paid
+C10031,M1034,pharmacy,2026-07-03,"Turner, Riggs and Roman Pharmacy",65862075360,62.81,56.53,paid
+C10032,M1020,pharmacy,2026-05-17,Suarez LLC Pharmacy,43598085130,28.8,25.92,pending
+C10033,M1033,pharmacy,2026-07-27,Newton and Sons Pharmacy,62332054505,193.22,173.9,denied
+C10034,M1013,pharmacy,2026-03-31,"Turner, Riggs and Roman Pharmacy",31722030525,26.47,23.82,paid
+C10035,M1077,pharmacy,2026-09-13,"Turner, Riggs and Roman Pharmacy",67877043630,100.74,90.67,paid
+C10036,M1020,pharmacy,2025-12-28,Campbell-Clark Pharmacy,67877043630,82.68,74.41,denied
+C10037,M1067,pharmacy,2026-12-01,Wagner-King Pharmacy,45802071708,605.98,545.38,paid
+C10038,M1002,pharmacy,2026-07-13,Moore-Bass Pharmacy,65862075360,61.4,55.26,paid
+C10039,M1039,medical,2026-09-17,"Shields, Cochran and Adams Clinic",85025,14.14,12.73,paid
+C10040,M1072,pharmacy,2026-09-25,Wagner-King Pharmacy,69238148503,79.01,71.11,paid
+C10041,M1008,pharmacy,2026-08-30,Moore-Bass Pharmacy,00713080431,172.02,154.82,denied
+C10042,M1060,pharmacy,2026-05-10,"Brewer, Bryant and Hickman Pharmacy",00713080431,209.94,188.95,denied
+C10043,M1077,pharmacy,2026-01-22,"Turner, Riggs and Roman Pharmacy",51672211402,26.27,23.64,pending
+C10044,M1069,pharmacy,2026-08-28,Wagner-King Pharmacy,66887000105,134.93,121.44,paid
+C10045,M1047,pharmacy,2026-04-27,Suarez LLC Pharmacy,43598085130,34.36,30.92,pending
+C10046,M1015,pharmacy,2026-04-21,Moore-Bass Pharmacy,62332054505,250.89,225.8,paid
+C10047,M1002,pharmacy,2026-11-03,Anderson-Bailey Pharmacy,00074707090,48.13,43.32,denied
+C10048,M1028,pharmacy,2026-09-17,"Smith, Montoya and Evans Pharmacy",00713080431,198.13,178.32,paid
+C10049,M1007,medical,2026-04-16,Dickson-Brady Clinic,80053,13.82,12.44,paid
+C10050,M1042,pharmacy,2026-04-20,"Cunningham, Stewart and Green Pharmacy",53746073490,23.04,20.74,paid
+C10051,M1062,pharmacy,2026-05-26,"Ferrell, Jones and Lewis Pharmacy",00054449911,56.78,51.1,paid
+C10052,M1073,pharmacy,2026-05-24,Newton and Sons Pharmacy,31722024530,39.58,35.62,denied
+C10053,M1060,pharmacy,2026-04-15,Campbell-Clark Pharmacy,00591350904,271.15,244.04,pending
+C10054,M1055,pharmacy,2026-02-12,"Moran, Allen and Foster Pharmacy",59148000813,534.11,480.7,paid
+C10055,M1006,pharmacy,2026-05-30,Moore-Bass Pharmacy,43598085130,31.69,28.52,paid
+C10056,M1043,pharmacy,2026-12-07,Newton and Sons Pharmacy,64661065030,123.25,110.92,paid
+C10057,M1068,pharmacy,2026-09-01,Smith PLC Pharmacy,72603028801,16.72,15.05,pending
+C10058,M1035,pharmacy,2026-11-23,"Brewer, Bryant and Hickman Pharmacy",00069024230,270.73,243.66,pending
+C10059,M1009,pharmacy,2026-08-10,Wagner-King Pharmacy,00006502804,664.76,598.28,pending
+C10060,M1070,pharmacy,2026-04-17,Harris-Walters Pharmacy,00527258037,102.49,92.24,paid
+C10061,M1001,pharmacy,2026-07-16,"Turner, Riggs and Roman Pharmacy",55111065401,68.59,61.73,paid
+C10062,M1030,pharmacy,2025-12-28,Harris-Walters Pharmacy,62332054505,252.61,227.35,paid
+C10063,M1027,pharmacy,2026-04-12,Moore-Bass Pharmacy,31722030525,23.96,21.56,pending
+C10064,M1048,pharmacy,2026-06-03,"Brewer, Bryant and Hickman Pharmacy",53746073490,29.32,26.39,paid
+C10065,M1058,pharmacy,2026-07-28,"Ferrell, Jones and Lewis Pharmacy",59148000813,667.19,600.47,paid
+C10066,M1071,pharmacy,2026-08-24,Newton and Sons Pharmacy,16571076709,137.39,123.65,pending
+C10067,M1027,pharmacy,2026-06-16,"Ferrell, Jones and Lewis Pharmacy",00054449911,50.98,45.88,paid
+C10068,M1007,pharmacy,2026-06-07,"Turner, Riggs and Roman Pharmacy",67457042612,25.42,22.88,paid
+C10069,M1061,pharmacy,2026-03-16,"Smith, Montoya and Evans Pharmacy",62332054505,196.69,177.02,denied
+C10070,M1020,pharmacy,2026-06-19,"Turner, Riggs and Roman Pharmacy",00069024230,337.91,304.12,paid
+C10071,M1023,pharmacy,2026-11-22,"Moran, Allen and Foster Pharmacy",00074707090,309.57,278.61,paid
+C10072,M1030,pharmacy,2026-10-15,"Garcia, Humphrey and Baker Pharmacy",17772010130,433.29,389.96,pending
+C10073,M1072,pharmacy,2026-02-28,Wagner-King Pharmacy,00074707090,46.56,41.9,paid
+C10074,M1079,pharmacy,2026-01-28,"Cunningham, Stewart and Green Pharmacy",45802071708,548.56,493.7,paid
+C10075,M1072,pharmacy,2026-07-04,"Smith, Montoya and Evans Pharmacy",68382060816,18.17,16.35,denied
+C10076,M1026,pharmacy,2026-08-16,"Ferrell, Jones and Lewis Pharmacy",00069131110,6874.36,6186.92,paid
+C10077,M1016,pharmacy,2026-04-29,Suarez LLC Pharmacy,17772010130,390.34,351.31,paid
+C10078,M1009,medical,2026-10-23,"Shields, Cochran and Adams Clinic",97110,46.67,42.0,paid
+C10079,M1012,pharmacy,2026-09-28,"Smith, Montoya and Evans Pharmacy",16714086601,33.53,30.18,paid
+C10080,M1033,pharmacy,2026-08-31,"Turner, Riggs and Roman Pharmacy",51285012570,262.1,235.89,paid
+C10081,M1008,pharmacy,2026-03-20,Wagner-King Pharmacy,00002248480,18623.17,16760.85,paid
+C10082,M1056,pharmacy,2026-03-10,"Brewer, Bryant and Hickman Pharmacy",68382060816,17.9,16.11,denied
+C10083,M1067,pharmacy,2026-01-05,"Smith, Montoya and Evans Pharmacy",00527258037,99.67,89.7,paid
+C10084,M1038,pharmacy,2026-03-27,"Turner, Riggs and Roman Pharmacy",70710147206,21.05,18.94,paid
+C10085,M1033,pharmacy,2026-06-19,"Brewer, Bryant and Hickman Pharmacy",16571076709,21.05,18.94,paid
+C10086,M1070,pharmacy,2026-11-04,Newton and Sons Pharmacy,67877043630,102.0,91.8,paid
+C10087,M1026,pharmacy,2026-01-23,"Smith, Montoya and Evans Pharmacy",16571076709,17.48,15.73,paid
+C10088,M1033,pharmacy,2026-05-28,"Garcia, Humphrey and Baker Pharmacy",62332054505,206.11,185.5,denied
+C10089,M1006,pharmacy,2026-08-15,Wagner-King Pharmacy,00069024230,300.76,270.68,paid
+C10090,M1035,medical,2026-03-09,Patton-Jenkins Clinic,80053,16.35,14.72,paid
+C10091,M1016,pharmacy,2026-09-08,Campbell-Clark Pharmacy,69097093498,89.91,80.92,paid
+C10092,M1070,pharmacy,2026-06-26,Moore-Bass Pharmacy,66887000105,107.6,96.84,pending
+C10093,M1009,pharmacy,2026-03-27,"Moran, Allen and Foster Pharmacy",55111065401,80.07,72.06,paid
+C10094,M1047,pharmacy,2026-08-25,Harris-Walters Pharmacy,62332054505,228.12,205.31,denied
+C10095,M1016,pharmacy,2025-12-30,Suarez LLC Pharmacy,31722024530,39.73,35.76,paid
+C10096,M1005,pharmacy,2026-09-28,Wagner-King Pharmacy,00713080431,184.43,165.99,paid
+C10097,M1013,medical,2026-10-05,Figueroa PLC Clinic,85025,11.56,10.4,paid
+C10098,M1052,pharmacy,2026-02-05,Wagner-King Pharmacy,53746073490,28.4,25.56,denied
+C10099,M1030,pharmacy,2026-06-01,Wagner-King Pharmacy,64661065030,150.99,135.89,paid
+C10100,M1022,pharmacy,2026-03-02,Campbell-Clark Pharmacy,00074707090,59.34,53.41,pending
+C10101,M1042,pharmacy,2026-12-13,Newton and Sons Pharmacy,51991036060,66.88,60.19,pending
+C10102,M1031,medical,2026-07-05,Patton-Jenkins Clinic,97110,330.97,297.87,paid
+C10103,M1013,pharmacy,2026-01-15,Newton and Sons Pharmacy,72603028801,16.26,14.63,pending
+C10104,M1060,pharmacy,2026-03-29,Harris-Walters Pharmacy,64661065030,155.93,140.34,paid
+C10105,M1058,pharmacy,2026-11-03,Wagner-King Pharmacy,17772010130,385.63,347.07,paid
+C10106,M1029,medical,2026-06-13,Johnson-Doyle Clinic,73721,297.47,267.72,paid
+C10107,M1051,pharmacy,2026-10-17,Smith PLC Pharmacy,67877043630,79.29,71.36,paid
+C10108,M1035,medical,2026-08-29,Williams-Cook Clinic,73721,295.07,265.56,paid
+C10109,M1068,pharmacy,2026-12-24,Suarez LLC Pharmacy,00781528464,69.55,62.6,paid
+C10110,M1033,pharmacy,2026-08-02,"Moran, Allen and Foster Pharmacy",69238148503,101.79,91.61,paid
+C10111,M1004,pharmacy,2026-12-10,"Ferrell, Jones and Lewis Pharmacy",00002248480,16953.35,15258.02,paid
+C10112,M1040,pharmacy,2026-11-19,Anderson-Bailey Pharmacy,00054449911,58.11,52.3,pending
+C10113,M1014,pharmacy,2026-08-09,"Turner, Riggs and Roman Pharmacy",69238148503,93.18,83.86,pending
+C10114,M1032,pharmacy,2026-09-17,Smith PLC Pharmacy,45802071708,597.7,537.93,paid
+C10115,M1066,pharmacy,2026-06-30,"Cunningham, Stewart and Green Pharmacy",69238148503,95.83,86.25,denied
+C10116,M1025,pharmacy,2026-10-27,Newton and Sons Pharmacy,64661065030,148.47,133.62,paid
+C10117,M1042,pharmacy,2026-07-16,"Garcia, Humphrey and Baker Pharmacy",00069131110,7112.59,6401.33,denied
+C10118,M1015,medical,2026-11-21,Patton-Jenkins Clinic,80053,14.91,13.42,paid
+C10119,M1052,pharmacy,2026-09-26,"Garcia, Humphrey and Baker Pharmacy",66887000105,119.36,107.42,paid
+C10120,M1070,pharmacy,2026-06-19,"Ferrell, Jones and Lewis Pharmacy",17772010130,410.07,369.06,paid
+C10121,M1048,pharmacy,2026-04-01,"Garcia, Humphrey and Baker Pharmacy",17772010130,3076.98,2769.28,paid
+C10122,M1051,pharmacy,2026-03-28,"Ferrell, Jones and Lewis Pharmacy",69097093498,108.23,97.41,denied
+C10123,M1036,pharmacy,2026-08-18,"Ferrell, Jones and Lewis Pharmacy",00002248480,18151.89,16336.7,paid
+C10124,M1077,pharmacy,2026-10-04,"Smith, Montoya and Evans Pharmacy",68382060816,18.22,16.4,paid
+C10125,M1027,pharmacy,2026-07-06,Moore-Bass Pharmacy,31722024530,38.75,34.88,denied
+C10126,M1021,medical,2026-08-14,"Shields, Cochran and Adams Clinic",71046,72.94,65.65,paid
+C10127,M1079,pharmacy,2026-04-07,"Garcia, Humphrey and Baker Pharmacy",51285012570,243.29,218.96,paid
+C10128,M1030,pharmacy,2026-01-25,Campbell-Clark Pharmacy,00074707090,46.17,41.55,paid
+C10129,M1018,pharmacy,2026-04-11,Smith PLC Pharmacy,70710175706,240.01,216.01,paid
+C10130,M1078,pharmacy,2026-04-06,Moore-Bass Pharmacy,17772010130,367.14,330.43,paid
+C10131,M1073,pharmacy,2026-04-24,Wagner-King Pharmacy,17772010130,416.46,374.81,paid
+C10132,M1063,pharmacy,2026-07-13,Suarez LLC Pharmacy,67457042612,26.4,23.76,pending
+C10133,M1000,pharmacy,2026-02-16,"Garcia, Humphrey and Baker Pharmacy",45802071708,497.22,447.5,paid
+C10134,M1022,pharmacy,2026-03-22,Smith PLC Pharmacy,64661065030,152.15,136.94,denied
+C10135,M1031,medical,2026-09-07,Nolan and Sons Clinic,99213,135.12,121.61,paid
+C10136,M1059,pharmacy,2026-09-12,Campbell-Clark Pharmacy,66887000105,117.64,105.88,denied
+C10137,M1040,medical,2026-01-20,"Wright, Garcia and Deleon Clinic",71046,83.75,75.38,pending
+C10138,M1064,pharmacy,2026-05-26,Newton and Sons Pharmacy,64661065030,145.48,130.93,pending
+C10139,M1057,pharmacy,2026-07-14,"Turner, Riggs and Roman Pharmacy",72252052004,12631.72,11368.55,paid
+C10140,M1057,medical,2026-05-29,Nolan-Flynn Clinic,97110,50.54,45.49,paid
+C10141,M1035,pharmacy,2026-03-13,Harris-Walters Pharmacy,72252052004,12371.89,11134.7,denied
+C10142,M1035,medical,2026-05-30,Figueroa PLC Clinic,73721,313.61,282.25,pending
+C10143,M1030,pharmacy,2026-11-24,"Ferrell, Jones and Lewis Pharmacy",68382060816,16.35,14.72,paid
+C10144,M1069,pharmacy,2026-07-29,Wagner-King Pharmacy,69097093498,99.86,89.87,paid
+C10145,M1049,pharmacy,2026-09-08,Smith PLC Pharmacy,51991036060,69.39,62.45,paid
+C10146,M1053,pharmacy,2026-11-06,"Moran, Allen and Foster Pharmacy",00074707090,55.32,49.79,pending
+C10147,M1053,medical,2026-10-04,Nolan-Flynn Clinic,73721,299.78,269.8,paid
+C10148,M1049,pharmacy,2026-05-16,Suarez LLC Pharmacy,00054449911,51.82,46.64,denied
+C10149,M1073,pharmacy,2025-12-30,"Cunningham, Stewart and Green Pharmacy",55111065401,88.73,79.86,pending
+C10150,M1038,pharmacy,2026-05-05,Anderson-Bailey Pharmacy,66887000105,118.34,106.51,pending
+C10151,M1053,pharmacy,2026-09-29,Harris-Walters Pharmacy,64661065030,155.17,139.65,denied
+C10152,M1077,medical,2026-11-05,Nolan and Sons Clinic,73721,337.28,303.55,paid
+C10153,M1055,pharmacy,2026-12-11,"Ferrell, Jones and Lewis Pharmacy",43598085130,32.28,29.05,pending
+C10154,M1051,pharmacy,2026-05-30,Anderson-Bailey Pharmacy,31722089530,34.46,31.01,paid
+C10155,M1016,pharmacy,2026-09-27,Wagner-King Pharmacy,00781528464,73.35,66.02,denied
+C10156,M1050,medical,2026-07-15,"Shields, Cochran and Adams Clinic",85025,12.72,11.45,denied
+C10157,M1010,pharmacy,2026-08-05,"Cunningham, Stewart and Green Pharmacy",69238148503,92.1,82.89,pending
+C10158,M1023,pharmacy,2026-03-18,Moore-Bass Pharmacy,31722030525,22.06,19.85,paid
+C10159,M1027,pharmacy,2026-03-18,Anderson-Bailey Pharmacy,55111065401,73.3,65.97,pending
+C10160,M1048,pharmacy,2026-06-05,Campbell-Clark Pharmacy,00781528464,63.54,57.19,paid
+C10161,M1053,pharmacy,2026-01-07,Harris-Walters Pharmacy,00069131110,7777.38,6999.64,paid
+C10162,M1002,pharmacy,2026-04-30,Moore-Bass Pharmacy,55111065401,86.23,77.61,denied
+C10163,M1028,pharmacy,2026-09-02,Anderson-Bailey Pharmacy,70710147206,17.52,15.77,paid
+C10164,M1005,pharmacy,2026-05-24,"Garcia, Humphrey and Baker Pharmacy",16714086601,36.66,32.99,paid
+C10165,M1002,pharmacy,2026-02-26,Smith PLC Pharmacy,65862075360,67.38,60.64,denied
+C10166,M1060,pharmacy,2026-06-17,"Brewer, Bryant and Hickman Pharmacy",67877043630,82.66,74.39,paid
+C10167,M1059,pharmacy,2026-02-12,Smith PLC Pharmacy,72603028801,18.35,16.52,paid
+C10168,M1077,pharmacy,2026-08-12,"Brewer, Bryant and Hickman Pharmacy",67877043630,98.78,88.9,denied
+C10169,M1014,pharmacy,2026-01-06,Newton and Sons Pharmacy,67457042612,28.15,25.34,paid
+C10170,M1074,pharmacy,2026-05-21,"Moran, Allen and Foster Pharmacy",69238148503,102.44,92.2,paid
+C10171,M1048,pharmacy,2026-07-22,"Smith, Montoya and Evans Pharmacy",00781528464,75.03,67.53,pending
+C10172,M1009,pharmacy,2026-01-06,Smith PLC Pharmacy,69097093498,117.98,106.18,denied
+C10173,M1031,pharmacy,2026-08-20,"Garcia, Humphrey and Baker Pharmacy",00074707090,55.08,49.57,paid
+C10174,M1076,pharmacy,2026-02-15,"Ferrell, Jones and Lewis Pharmacy",00713080431,206.11,185.5,paid
+C10175,M1005,pharmacy,2026-06-14,"Smith, Montoya and Evans Pharmacy",00006502804,776.54,698.89,paid
+C10176,M1047,pharmacy,2026-01-15,"Garcia, Humphrey and Baker Pharmacy",70710175706,262.94,236.65,paid
+C10177,M1001,pharmacy,2026-05-15,Anderson-Bailey Pharmacy,72252052004,11561.29,10405.16,pending
+C10178,M1055,pharmacy,2026-03-15,"Moran, Allen and Foster Pharmacy",31722024530,42.75,38.48,paid
+C10179,M1058,pharmacy,2026-04-26,Harris-Walters Pharmacy,00527258037,97.84,88.06,paid
+C10180,M1066,pharmacy,2026-10-02,Newton and Sons Pharmacy,00054449911,55.51,49.96,paid
+C10181,M1068,pharmacy,2026-05-15,Wagner-King Pharmacy,69097093498,108.24,97.42,pending
+C10182,M1075,pharmacy,2026-09-29,Harris-Walters Pharmacy,45802071708,531.08,477.97,paid
+C10183,M1011,pharmacy,2026-10-28,Smith PLC Pharmacy,43598085130,30.75,27.68,paid
+C10184,M1059,pharmacy,2026-03-30,Smith PLC Pharmacy,59148000813,4739.44,4265.5,denied
+C10185,M1043,pharmacy,2026-01-26,Suarez LLC Pharmacy,64661065030,145.38,130.84,paid
+C10186,M1023,medical,2026-01-04,"Mckee, Gardner and Davenport Clinic",71046,73.38,66.04,pending
+C10187,M1033,medical,2026-07-13,Johnson-Doyle Clinic,71046,67.45,60.71,paid
+C10188,M1035,pharmacy,2026-12-28,"Smith, Montoya and Evans Pharmacy",72603028801,110.89,99.8,denied
+C10189,M1010,pharmacy,2026-05-05,Smith PLC Pharmacy,00069024230,259.52,233.57,paid
+C10190,M1071,pharmacy,2026-08-22,Moore-Bass Pharmacy,31722030525,26.17,23.55,paid
+C10191,M1062,pharmacy,2026-10-09,"Garcia, Humphrey and Baker Pharmacy",00713080431,205.75,185.18,pending
+C10192,M1037,pharmacy,2026-08-23,"Moran, Allen and Foster Pharmacy",72252052004,12507.61,11256.85,paid
+C10193,M1039,medical,2026-09-30,Figueroa PLC Clinic,73721,306.4,275.76,denied
+C10194,M1067,pharmacy,2026-12-10,"Turner, Riggs and Roman Pharmacy",17772010130,406.05,365.44,paid
+C10195,M1070,pharmacy,2026-03-10,Newton and Sons Pharmacy,72603028801,17.63,15.87,paid
+C10196,M1034,pharmacy,2026-01-04,Moore-Bass Pharmacy,68382060816,17.81,16.03,paid
+C10197,M1024,pharmacy,2026-02-21,"Moran, Allen and Foster Pharmacy",00002248480,15394.72,13855.25,paid
+C10198,M1023,medical,2026-02-12,Nolan and Sons Clinic,73721,280.76,252.68,paid
+C10199,M1035,pharmacy,2026-08-30,Moore-Bass Pharmacy,00781528464,61.43,55.29,denied
+C10200,M1076,pharmacy,2026-07-22,"Turner, Riggs and Roman Pharmacy",00006502804,813.43,732.09,paid
+C10201,M1024,pharmacy,2026-03-17,Harris-Walters Pharmacy,00006502804,814.23,732.81,paid
+C10202,M1038,pharmacy,2026-09-10,"Brewer, Bryant and Hickman Pharmacy",62332054505,207.65,186.89,paid
+C10203,M1035,pharmacy,2026-10-04,"Brewer, Bryant and Hickman Pharmacy",00781528464,70.82,63.74,paid
+C10204,M1037,pharmacy,2026-02-27,"Turner, Riggs and Roman Pharmacy",70710175706,295.81,266.23,paid
+C10205,M1062,pharmacy,2026-08-07,Campbell-Clark Pharmacy,00002150680,17643.32,15878.99,paid
+C10206,M1036,pharmacy,2026-09-27,"Smith, Montoya and Evans Pharmacy",16714086601,37.55,33.8,pending
+C10207,M1023,pharmacy,2026-02-07,Anderson-Bailey Pharmacy,51672211402,28.88,25.99,paid
+C10208,M1061,pharmacy,2026-10-23,Harris-Walters Pharmacy,00074707090,48.54,43.69,paid
+C10209,M1062,pharmacy,2026-12-16,Suarez LLC Pharmacy,72603028801,19.68,17.71,paid
+C10210,M1006,pharmacy,2026-02-05,"Garcia, Humphrey and Baker Pharmacy",00074707090,53.39,48.05,paid
+C10211,M1038,pharmacy,2026-01-06,"Smith, Montoya and Evans Pharmacy",62332054505,202.61,182.35,paid
+C10212,M1071,medical,2026-04-21,Williams-Cook Clinic,99214,227.65,204.89,pending
+C10213,M1079,medical,2026-09-01,Johnson-Doyle Clinic,93000,27.05,24.35,paid
+C10214,M1057,pharmacy,2026-12-13,Suarez LLC Pharmacy,00002248480,17877.12,16089.41,pending
+C10215,M1054,pharmacy,2026-05-22,"Smith, Montoya and Evans Pharmacy",00002248480,15612.28,14051.05,paid
+C10216,M1078,medical,2026-09-15,Davis Group Clinic,80053,16.06,14.45,paid
+C10217,M1027,pharmacy,2026-01-24,Smith PLC Pharmacy,43598085130,36.53,32.88,paid
+C10218,M1030,pharmacy,2026-09-06,"Brewer, Bryant and Hickman Pharmacy",66887000105,124.58,112.12,paid
+C10219,M1000,pharmacy,2026-08-14,"Brewer, Bryant and Hickman Pharmacy",16571076709,18.98,17.08,pending
+C10220,M1060,pharmacy,2026-02-03,"Smith, Montoya and Evans Pharmacy",67877043630,90.48,81.43,paid
+C10221,M1036,medical,2026-10-06,"Patterson, Smith and Jones Clinic",85025,10.92,9.83,pending
+C10222,M1033,pharmacy,2026-11-04,Smith PLC Pharmacy,16714086601,29.78,26.8,denied
+C10223,M1025,pharmacy,2026-08-04,Wagner-King Pharmacy,72603081501,24.35,21.92,pending
+C10224,M1019,pharmacy,2026-02-10,Smith PLC Pharmacy,00527258037,83.83,75.45,paid
+C10225,M1007,pharmacy,2026-12-23,"Moran, Allen and Foster Pharmacy",65862075360,65.29,58.76,paid
+C10226,M1072,pharmacy,2026-10-10,"Smith, Montoya and Evans Pharmacy",31722030525,26.68,24.01,paid
+C10227,M1038,pharmacy,2026-05-04,Moore-Bass Pharmacy,72603081501,22.87,20.58,pending
+C10228,M1069,pharmacy,2026-06-02,"Turner, Riggs and Roman Pharmacy",00781528464,75.3,67.77,pending
+C10229,M1005,pharmacy,2026-05-12,"Smith, Montoya and Evans Pharmacy",72603081501,22.86,20.57,pending
+C10230,M1032,pharmacy,2026-07-01,"Smith, Montoya and Evans Pharmacy",16714086601,36.21,32.59,paid
+C10231,M1073,medical,2026-05-01,Dickson-Brady Clinic,97110,41.73,37.56,denied
+C10232,M1034,pharmacy,2026-11-03,Campbell-Clark Pharmacy,62332054505,254.19,228.77,denied
+C10233,M1022,pharmacy,2026-10-24,Campbell-Clark Pharmacy,31722024530,34.0,30.6,pending
+C10234,M1035,pharmacy,2026-02-04,Moore-Bass Pharmacy,67457042612,24.99,22.49,paid
+C10235,M1062,pharmacy,2026-12-14,Suarez LLC Pharmacy,72252052004,13180.36,11862.32,paid
+C10236,M1042,pharmacy,2026-08-17,Suarez LLC Pharmacy,59148000813,580.92,522.83,paid
+C10237,M1020,pharmacy,2026-10-27,Harris-Walters Pharmacy,64661065030,147.79,133.01,paid
+C10238,M1036,pharmacy,2026-09-12,Moore-Bass Pharmacy,65862075360,58.21,52.39,pending
+C10239,M1004,medical,2026-06-05,Nolan and Sons Clinic,93000,165.88,149.29,pending
+C10240,M1041,pharmacy,2026-09-22,"Ferrell, Jones and Lewis Pharmacy",64661065030,124.35,111.92,paid
+C10241,M1065,pharmacy,2026-12-16,Suarez LLC Pharmacy,00069024230,342.29,308.06,paid
+C10242,M1059,pharmacy,2026-04-05,"Turner, Riggs and Roman Pharmacy",31722030525,25.73,23.16,pending
+C10243,M1046,pharmacy,2026-10-19,"Turner, Riggs and Roman Pharmacy",64661065030,122.99,110.69,denied
+C10244,M1056,pharmacy,2026-07-12,"Garcia, Humphrey and Baker Pharmacy",51991036060,83.05,74.74,paid
+C10245,M1016,pharmacy,2026-06-22,"Turner, Riggs and Roman Pharmacy",16714086601,31.06,27.95,paid
+C10246,M1062,pharmacy,2026-06-05,Newton and Sons Pharmacy,55111065401,77.31,69.58,paid
+C10247,M1077,pharmacy,2026-09-21,"Garcia, Humphrey and Baker Pharmacy",51285012570,224.4,201.96,paid
+C10248,M1070,pharmacy,2026-04-05,"Ferrell, Jones and Lewis Pharmacy",00713080431,206.82,186.14,paid
+C10249,M1028,pharmacy,2026-11-04,"Moran, Allen and Foster Pharmacy",00054449911,57.4,51.66,paid
+C10250,M1019,pharmacy,2026-10-28,"Moran, Allen and Foster Pharmacy",16714086601,33.56,30.2,pending
+C10251,M1065,pharmacy,2026-01-28,"Ferrell, Jones and Lewis Pharmacy",31722030525,27.67,24.9,paid
+C10252,M1060,pharmacy,2026-11-15,Moore-Bass Pharmacy,00006502804,4263.77,3837.39,paid
+C10253,M1049,medical,2026-03-27,Walsh LLC Clinic,85025,12.44,11.2,paid
+C10254,M1017,pharmacy,2026-06-16,"Turner, Riggs and Roman Pharmacy",72252052004,12932.79,11639.51,paid
+C10255,M1053,pharmacy,2026-08-08,Campbell-Clark Pharmacy,69238148503,84.65,76.18,paid
+C10256,M1034,medical,2026-05-15,Nolan and Sons Clinic,85025,14.16,12.74,paid
+C10257,M1075,pharmacy,2026-01-07,"Ferrell, Jones and Lewis Pharmacy",00781528464,62.7,56.43,denied
+C10258,M1019,pharmacy,2026-11-04,Moore-Bass Pharmacy,31722030525,28.13,25.32,pending
+C10259,M1042,pharmacy,2026-03-04,Anderson-Bailey Pharmacy,67877043630,92.79,83.51,denied
+C10260,M1058,pharmacy,2026-03-15,Suarez LLC Pharmacy,59148000813,629.95,566.96,paid
+C10261,M1030,medical,2026-10-16,Hancock and Sons Clinic,97110,52.24,47.02,denied
+C10262,M1052,pharmacy,2026-05-01,Harris-Walters Pharmacy,72603081501,22.5,20.25,paid
+C10263,M1048,pharmacy,2026-11-15,Moore-Bass Pharmacy,67877043630,87.01,78.31,pending
+C10264,M1019,pharmacy,2026-09-10,Campbell-Clark Pharmacy,72603081501,26.53,23.88,pending
+C10265,M1064,pharmacy,2026-04-08,"Brewer, Bryant and Hickman Pharmacy",00006502804,811.02,729.92,denied
+C10266,M1056,medical,2025-12-31,Williams-Cook Clinic,97110,44.98,40.48,paid
+C10267,M1001,pharmacy,2026-12-09,Moore-Bass Pharmacy,51672211402,29.27,26.34,paid
+C10268,M1019,medical,2026-01-28,Dickson-Brady Clinic,73721,306.9,276.21,paid
+C10269,M1043,pharmacy,2026-09-17,"Ferrell, Jones and Lewis Pharmacy",72603028801,17.86,16.07,denied
+C10270,M1010,pharmacy,2026-06-24,"Garcia, Humphrey and Baker Pharmacy",66887000105,125.68,113.11,paid
+C10271,M1068,pharmacy,2026-10-01,Harris-Walters Pharmacy,66887000105,131.11,118.0,pending
+C10272,M1062,pharmacy,2026-09-06,"Garcia, Humphrey and Baker Pharmacy",59148000813,661.97,595.77,denied
+C10273,M1030,pharmacy,2026-08-21,"Moran, Allen and Foster Pharmacy",00002248480,14374.35,12936.92,paid
+C10274,M1011,medical,2026-06-25,Hancock and Sons Clinic,71046,83.95,75.56,pending
+C10275,M1012,pharmacy,2026-10-14,Campbell-Clark Pharmacy,00002150680,19294.56,17365.1,pending
+C10276,M1003,pharmacy,2026-01-31,"Ferrell, Jones and Lewis Pharmacy",51991036060,70.01,63.01,paid
+C10277,M1037,pharmacy,2026-03-19,"Cunningham, Stewart and Green Pharmacy",31722089530,37.82,34.04,paid
+C10278,M1031,pharmacy,2026-09-07,"Brewer, Bryant and Hickman Pharmacy",00527258037,90.83,81.75,denied
+C10279,M1023,pharmacy,2026-04-19,"Garcia, Humphrey and Baker Pharmacy",31722089530,38.82,34.94,paid
+C10280,M1048,medical,2026-07-28,"Wright, Garcia and Deleon Clinic",99213,123.83,111.45,denied
+C10281,M1074,pharmacy,2026-06-19,Moore-Bass Pharmacy,68382060816,19.57,17.61,paid
+C10282,M1032,pharmacy,2026-07-10,"Garcia, Humphrey and Baker Pharmacy",64661065030,700.01,630.01,pending
+C10283,M1059,pharmacy,2026-06-01,"Cunningham, Stewart and Green Pharmacy",00591350904,1091.7,982.53,paid
+C10284,M1009,pharmacy,2026-09-27,"Brewer, Bryant and Hickman Pharmacy",00069131110,7623.16,6860.84,pending
+C10285,M1038,pharmacy,2026-04-28,"Smith, Montoya and Evans Pharmacy",00527258037,106.18,95.56,pending
+C10286,M1038,pharmacy,2026-09-11,Moore-Bass Pharmacy,00074707090,55.08,49.57,paid
+C10287,M1061,medical,2026-04-06,Patton-Jenkins Clinic,71046,83.99,75.59,paid
+C10288,M1045,pharmacy,2026-03-30,"Smith, Montoya and Evans Pharmacy",45802071708,496.19,446.57,denied
+C10289,M1037,pharmacy,2026-02-10,Newton and Sons Pharmacy,70710175706,245.31,220.78,paid
+C10290,M1050,medical,2026-03-08,Dickson-Brady Clinic,99214,226.74,204.07,paid
+C10291,M1006,pharmacy,2026-02-09,Harris-Walters Pharmacy,72252052004,9919.53,8927.58,denied
+C10292,M1036,pharmacy,2026-07-12,Harris-Walters Pharmacy,00002248480,17732.61,15959.35,paid
+C10293,M1028,pharmacy,2026-10-02,Anderson-Bailey Pharmacy,00713080431,1586.5,1427.85,paid
+C10294,M1017,medical,2026-03-05,Dickson-Brady Clinic,71046,76.04,68.44,paid
+C10295,M1005,pharmacy,2026-03-17,"Garcia, Humphrey and Baker Pharmacy",69238148503,100.86,90.77,paid
+C10296,M1074,pharmacy,2026-06-23,"Cunningham, Stewart and Green Pharmacy",72252052004,12493.36,11244.02,paid
+C10297,M1037,pharmacy,2026-09-19,"Moran, Allen and Foster Pharmacy",59148000813,624.84,562.36,paid
+C10298,M1025,pharmacy,2026-12-20,"Brewer, Bryant and Hickman Pharmacy",00781528464,71.57,64.41,paid
+C10299,M1046,pharmacy,2026-07-08,Wagner-King Pharmacy,53746073490,28.44,25.6,denied
+C10300,M1021,pharmacy,2026-04-10,"Ferrell, Jones and Lewis Pharmacy",69097093498,104.82,94.34,paid
+C10301,M1037,pharmacy,2026-02-02,Moore-Bass Pharmacy,00069131110,8113.26,7301.93,paid
+C10302,M1009,pharmacy,2026-03-09,Moore-Bass Pharmacy,00002150680,18450.17,16605.15,paid
+C10303,M1050,pharmacy,2026-03-21,Smith PLC Pharmacy,69238148503,97.0,87.3,denied
+C10304,M1050,medical,2026-03-03,Johnson-Doyle Clinic,99214,191.85,172.66,paid
+C10305,M1058,pharmacy,2026-01-02,"Moran, Allen and Foster Pharmacy",16714086601,31.65,28.48,paid
+C10306,M1033,pharmacy,2026-07-11,"Garcia, Humphrey and Baker Pharmacy",67877043630,96.31,86.68,denied
+C10307,M1047,pharmacy,2026-04-07,"Garcia, Humphrey and Baker Pharmacy",51991036060,74.75,67.28,paid
+C10308,M1003,pharmacy,2026-12-19,Moore-Bass Pharmacy,16714086601,35.63,32.07,denied
+C10309,M1041,pharmacy,2026-07-18,"Turner, Riggs and Roman Pharmacy",31722089530,44.19,39.77,denied
+C10310,M1059,pharmacy,2026-09-09,"Moran, Allen and Foster Pharmacy",00713080431,179.59,161.63,paid
+C10311,M1017,pharmacy,2026-02-12,"Moran, Allen and Foster Pharmacy",00002150680,17698.46,15928.61,paid
+C10312,M1063,pharmacy,2026-11-10,"Ferrell, Jones and Lewis Pharmacy",00591350904,308.13,277.32,paid
+C10313,M1068,pharmacy,2026-06-25,Wagner-King Pharmacy,00074707090,46.23,41.61,paid
+C10314,M1069,pharmacy,2026-11-12,Anderson-Bailey Pharmacy,00002150680,16434.61,14791.15,pending
+C10315,M1019,pharmacy,2026-07-26,Newton and Sons Pharmacy,51991036060,79.32,71.39,pending
+C10316,M1062,medical,2026-06-17,Patton-Jenkins Clinic,93000,27.41,24.67,denied
+C10317,M1004,pharmacy,2026-06-07,"Ferrell, Jones and Lewis Pharmacy",17772010130,410.76,369.68,paid
+C10318,M1030,pharmacy,2026-03-05,Moore-Bass Pharmacy,00069131110,6668.94,6002.05,paid
+C10319,M1047,pharmacy,2026-01-15,"Garcia, Humphrey and Baker Pharmacy",31722030525,21.8,19.62,denied
+C10320,M1045,pharmacy,2026-12-07,"Garcia, Humphrey and Baker Pharmacy",66887000105,132.79,119.51,paid
+C10321,M1015,medical,2026-06-20,Figueroa PLC Clinic,80053,15.29,13.76,pending
+C10322,M1076,pharmacy,2026-10-24,Smith PLC Pharmacy,45802071708,473.88,426.49,paid
+C10323,M1031,pharmacy,2026-05-23,Anderson-Bailey Pharmacy,64661065030,122.84,110.56,paid
+C10324,M1008,pharmacy,2026-01-24,Smith PLC Pharmacy,00591350904,295.69,266.12,denied
+C10325,M1029,medical,2026-08-15,Figueroa PLC Clinic,97110,43.3,38.97,paid
+C10326,M1076,pharmacy,2026-01-16,Campbell-Clark Pharmacy,51672211402,31.33,28.2,paid
+C10327,M1016,medical,2026-02-20,Walsh LLC Clinic,80053,14.75,13.28,denied
+C10328,M1014,pharmacy,2026-07-21,"Brewer, Bryant and Hickman Pharmacy",72603081501,21.62,19.46,paid
+C10329,M1030,pharmacy,2026-04-18,Anderson-Bailey Pharmacy,70710175706,233.1,209.79,denied
+C10330,M1033,medical,2026-12-26,Walsh LLC Clinic,71046,69.8,62.82,paid
+C10331,M1067,pharmacy,2026-02-09,Suarez LLC Pharmacy,51285012570,231.66,208.49,paid
+C10332,M1057,pharmacy,2026-10-03,Moore-Bass Pharmacy,62332054505,240.99,216.89,paid
+C10333,M1057,pharmacy,2026-08-06,"Moran, Allen and Foster Pharmacy",69238148503,90.78,81.7,denied
+C10334,M1005,pharmacy,2026-10-13,"Smith, Montoya and Evans Pharmacy",64661065030,129.73,116.76,denied
+C10335,M1003,pharmacy,2026-03-20,"Garcia, Humphrey and Baker Pharmacy",31722030525,23.23,20.91,paid
+C10336,M1051,pharmacy,2026-07-07,Harris-Walters Pharmacy,31722030525,28.13,25.32,pending
+C10337,M1056,pharmacy,2026-06-10,Moore-Bass Pharmacy,16571076709,19.69,17.72,paid
+C10338,M1077,pharmacy,2026-06-08,Anderson-Bailey Pharmacy,72603081501,25.93,23.34,paid
+C10339,M1079,pharmacy,2026-11-07,"Ferrell, Jones and Lewis Pharmacy",51285012570,227.13,204.42,denied
+C10340,M1048,pharmacy,2026-12-25,Anderson-Bailey Pharmacy,00002150680,17209.19,15488.27,denied
+C10341,M1064,pharmacy,2026-04-18,Moore-Bass Pharmacy,64661065030,142.17,127.95,denied
+C10342,M1014,medical,2026-08-12,Johnson-Doyle Clinic,99213,133.78,120.4,denied
+C10343,M1055,pharmacy,2026-08-08,Smith PLC Pharmacy,53746073490,27.95,25.16,pending
+C10344,M1043,pharmacy,2026-09-24,Suarez LLC Pharmacy,42794001208,208.62,187.76,pending
+C10345,M1012,pharmacy,2026-12-09,Newton and Sons Pharmacy,17772010130,409.63,368.67,paid
+C10346,M1032,pharmacy,2026-03-14,"Garcia, Humphrey and Baker Pharmacy",16571076709,18.31,16.48,paid
+C10347,M1060,pharmacy,2026-03-15,"Garcia, Humphrey and Baker Pharmacy",00591350904,308.7,277.83,paid
+C10348,M1011,pharmacy,2026-08-26,"Moran, Allen and Foster Pharmacy",00054449911,49.95,44.96,pending
+C10349,M1047,medical,2026-02-23,Hancock and Sons Clinic,85025,11.15,10.04,paid
+C10350,M1071,pharmacy,2026-03-01,"Smith, Montoya and Evans Pharmacy",51672211402,29.52,26.57,denied
+C10351,M1052,pharmacy,2026-01-24,"Moran, Allen and Foster Pharmacy",72603081501,22.15,19.93,paid
+C10352,M1054,medical,2025-12-28,Johnson-Doyle Clinic,80053,17.43,15.69,paid
+C10353,M1039,medical,2026-06-10,"Wright, Garcia and Deleon Clinic",80053,17.86,16.07,paid
+C10354,M1027,pharmacy,2026-08-02,"Turner, Riggs and Roman Pharmacy",66887000105,105.63,95.07,paid
+C10355,M1013,pharmacy,2026-04-13,Smith PLC Pharmacy,65862075360,62.39,56.15,paid
+C10356,M1014,pharmacy,2026-03-22,Anderson-Bailey Pharmacy,00006502804,786.59,707.93,paid
+C10357,M1054,pharmacy,2026-09-12,Campbell-Clark Pharmacy,00002248480,16922.62,15230.36,denied
+C10358,M1079,pharmacy,2026-09-11,Harris-Walters Pharmacy,66887000105,135.27,121.74,denied
+C10359,M1003,medical,2026-06-12,Nolan and Sons Clinic,99213,143.32,128.99,denied
+C10360,M1034,pharmacy,2026-09-05,Harris-Walters Pharmacy,69097093498,117.61,105.85,paid
+C10361,M1039,pharmacy,2026-12-01,Newton and Sons Pharmacy,00006502804,650.57,585.51,paid
+C10362,M1018,pharmacy,2026-10-12,"Brewer, Bryant and Hickman Pharmacy",31722024530,37.48,33.73,denied
+C10363,M1018,medical,2026-08-13,Williams-Cook Clinic,71046,76.8,69.12,paid
+C10364,M1027,pharmacy,2026-08-26,"Turner, Riggs and Roman Pharmacy",68382060816,16.43,14.79,pending
+C10365,M1020,pharmacy,2026-12-04,Anderson-Bailey Pharmacy,43598085130,31.65,28.48,paid
+C10366,M1072,pharmacy,2026-06-01,Anderson-Bailey Pharmacy,00054449911,53.51,48.16,denied
+C10367,M1019,pharmacy,2026-07-15,"Cunningham, Stewart and Green Pharmacy",45802071708,472.85,425.57,paid
+C10368,M1010,pharmacy,2026-08-22,"Cunningham, Stewart and Green Pharmacy",00002150680,18208.66,16387.79,paid
+C10369,M1062,pharmacy,2026-11-25,Suarez LLC Pharmacy,51672211402,28.58,25.72,denied
+C10370,M1027,pharmacy,2026-10-26,"Ferrell, Jones and Lewis Pharmacy",31722024530,38.5,34.65,denied
+C10371,M1014,pharmacy,2026-01-23,Suarez LLC Pharmacy,00591350904,243.13,218.82,paid
+C10372,M1062,pharmacy,2026-02-26,"Smith, Montoya and Evans Pharmacy",16714086601,35.66,32.09,denied
+C10373,M1028,medical,2026-04-19,Davis Group Clinic,93000,27.5,24.75,pending
+C10374,M1000,pharmacy,2026-09-28,"Cunningham, Stewart and Green Pharmacy",00002248480,18865.52,16978.97,paid
+C10375,M1017,pharmacy,2026-07-24,Smith PLC Pharmacy,31722030525,23.23,20.91,paid
+C10376,M1000,pharmacy,2026-04-12,"Moran, Allen and Foster Pharmacy",68382060816,17.48,15.73,pending
+C10377,M1016,pharmacy,2026-02-11,"Brewer, Bryant and Hickman Pharmacy",66887000105,127.53,114.78,pending
+C10378,M1064,pharmacy,2026-09-06,Smith PLC Pharmacy,69097093498,105.74,95.17,denied
+C10379,M1045,pharmacy,2026-09-10,Campbell-Clark Pharmacy,17772010130,462.02,415.82,paid
+C10380,M1005,medical,2026-12-08,Hancock and Sons Clinic,71046,71.34,64.21,pending
+C10381,M1009,pharmacy,2026-06-29,Wagner-King Pharmacy,00074707090,45.05,40.54,paid
+C10382,M1051,pharmacy,2026-06-26,"Smith, Montoya and Evans Pharmacy",72252052004,11791.46,10612.31,pending
+C10383,M1002,pharmacy,2026-01-26,Suarez LLC Pharmacy,64661065030,132.47,119.22,paid
+C10384,M1058,pharmacy,2026-01-11,"Smith, Montoya and Evans Pharmacy",17772010130,382.29,344.06,paid
+C10385,M1013,pharmacy,2026-06-04,Harris-Walters Pharmacy,00002248480,14621.65,13159.48,paid
+C10386,M1067,pharmacy,2026-04-24,Suarez LLC Pharmacy,69238148503,88.77,79.89,paid
+C10387,M1043,pharmacy,2026-03-29,"Ferrell, Jones and Lewis Pharmacy",00713080431,189.31,170.38,paid
+C10388,M1009,pharmacy,2026-01-30,"Brewer, Bryant and Hickman Pharmacy",16571076709,17.81,16.03,denied
+C10389,M1065,medical,2026-12-15,Nolan and Sons Clinic,99213,141.7,127.53,paid
+C10390,M1044,medical,2026-10-29,"Mckee, Gardner and Davenport Clinic",80053,17.58,15.82,paid
+C10391,M1032,pharmacy,2026-07-26,"Brewer, Bryant and Hickman Pharmacy",00527258037,87.1,78.39,paid
+C10392,M1009,pharmacy,2026-12-10,"Brewer, Bryant and Hickman Pharmacy",66887000105,108.01,97.21,paid
+C10393,M1063,pharmacy,2026-12-28,"Garcia, Humphrey and Baker Pharmacy",66887000105,134.48,121.03,pending
+C10394,M1074,pharmacy,2026-08-31,Campbell-Clark Pharmacy,51285012570,278.16,250.34,pending
+C10395,M1072,pharmacy,2026-04-05,Wagner-King Pharmacy,53746073490,27.65,24.88,denied
+C10396,M1040,pharmacy,2026-01-11,"Garcia, Humphrey and Baker Pharmacy",31722024530,37.17,33.45,paid
+C10397,M1056,pharmacy,2026-09-30,Moore-Bass Pharmacy,00069131110,7130.13,6417.12,paid
+C10398,M1007,pharmacy,2026-06-18,"Smith, Montoya and Evans Pharmacy",17772010130,457.55,411.8,paid
+C10399,M1059,pharmacy,2026-08-23,"Ferrell, Jones and Lewis Pharmacy",16714086601,34.01,30.61,pending
+C10400,M1036,medical,2026-11-28,"Mckee, Gardner and Davenport Clinic",97110,41.01,36.91,paid
+C10401,M1011,pharmacy,2026-03-04,Harris-Walters Pharmacy,16571076709,19.47,17.52,denied
+C10402,M1059,pharmacy,2026-07-30,Suarez LLC Pharmacy,00002248480,17017.22,15315.5,denied
+C10403,M1005,pharmacy,2026-08-17,Campbell-Clark Pharmacy,16714086601,34.46,31.01,pending
+C10404,M1024,medical,2026-06-25,"Wright, Garcia and Deleon Clinic",99214,1531.99,1378.79,paid
+C10405,M1019,pharmacy,2026-01-30,"Turner, Riggs and Roman Pharmacy",00069131110,32467.68,29220.91,paid
+C10406,M1043,medical,2026-05-04,Johnson-Doyle Clinic,97110,46.58,41.92,paid
+C10407,M1005,pharmacy,2026-04-28,"Brewer, Bryant and Hickman Pharmacy",64661065030,141.12,127.01,paid
+C10408,M1067,pharmacy,2026-08-30,Moore-Bass Pharmacy,62332054505,238.54,214.69,denied
+C10409,M1047,pharmacy,2026-11-06,Anderson-Bailey Pharmacy,69097093498,108.06,97.25,paid
+C10410,M1043,pharmacy,2026-04-27,Campbell-Clark Pharmacy,00591350904,264.49,238.04,denied
+C10411,M1042,pharmacy,2026-09-07,"Garcia, Humphrey and Baker Pharmacy",00002150680,99487.18,89538.46,paid
+C10412,M1049,pharmacy,2026-04-12,"Turner, Riggs and Roman Pharmacy",43598085130,30.82,27.74,paid
+C10413,M1077,pharmacy,2026-12-08,Harris-Walters Pharmacy,00527258037,87.52,78.77,paid
+C10414,M1018,pharmacy,2026-10-21,"Smith, Montoya and Evans Pharmacy",00006502804,681.86,613.67,paid
+C10415,M1050,pharmacy,2026-07-17,"Garcia, Humphrey and Baker Pharmacy",67457042612,23.51,21.16,paid
+C10416,M1039,pharmacy,2026-06-12,"Moran, Allen and Foster Pharmacy",70710175706,267.58,240.82,denied
+C10417,M1042,pharmacy,2026-04-22,Campbell-Clark Pharmacy,00713080431,188.25,169.42,paid
+C10418,M1067,pharmacy,2026-04-25,Harris-Walters Pharmacy,31722024530,41.05,36.94,paid
+C10419,M1065,medical,2026-12-18,"Tran, Jordan and Williams Clinic",99214,207.82,187.04,paid
+C10420,M1023,medical,2026-05-24,"Patterson, Smith and Jones Clinic",93000,22.64,20.38,paid
+C10421,M1062,pharmacy,2026-07-04,Campbell-Clark Pharmacy,00074707090,49.88,44.89,paid
+C10422,M1019,pharmacy,2026-12-24,"Brewer, Bryant and Hickman Pharmacy",17772010130,388.88,349.99,paid
+C10423,M1012,pharmacy,2026-08-25,Campbell-Clark Pharmacy,00002248480,15604.89,14044.4,denied
+C10424,M1067,medical,2026-07-14,Patton-Jenkins Clinic,71046,79.19,71.27,paid
+C10425,M1079,pharmacy,2026-05-28,Wagner-King Pharmacy,69097093498,109.62,98.66,paid
+C10426,M1020,pharmacy,2026-03-06,"Brewer, Bryant and Hickman Pharmacy",65862075360,61.37,55.23,paid
+C10427,M1079,pharmacy,2026-05-09,Campbell-Clark Pharmacy,45802071708,587.25,528.52,paid
+C10428,M1052,medical,2026-09-30,Davis Group Clinic,71046,78.14,70.33,paid
+C10429,M1056,pharmacy,2026-08-13,Smith PLC Pharmacy,42794001208,197.26,177.53,denied
+C10430,M1057,pharmacy,2026-10-02,Newton and Sons Pharmacy,72603081501,21.85,19.67,paid
+C10431,M1060,pharmacy,2026-03-12,"Ferrell, Jones and Lewis Pharmacy",31722030525,24.86,22.37,paid
+C10432,M1056,pharmacy,2026-07-17,"Smith, Montoya and Evans Pharmacy",31722089530,38.31,34.48,pending
+C10433,M1048,pharmacy,2026-12-02,Campbell-Clark Pharmacy,31722030525,26.52,23.87,denied
+C10434,M1025,pharmacy,2026-06-06,"Brewer, Bryant and Hickman Pharmacy",00002248480,16701.79,15031.61,denied
+C10435,M1006,medical,2026-09-09,"Patterson, Smith and Jones Clinic",80053,14.12,12.71,pending
+C10436,M1013,pharmacy,2026-02-10,"Turner, Riggs and Roman Pharmacy",51285012570,287.03,258.33,denied
+C10437,M1010,pharmacy,2026-12-19,"Ferrell, Jones and Lewis Pharmacy",00069131110,7982.91,7184.62,paid
+C10438,M1065,medical,2026-08-07,"Shields, Cochran and Adams Clinic",93000,24.55,22.1,paid
+C10439,M1028,pharmacy,2026-03-25,"Moran, Allen and Foster Pharmacy",72603028801,19.72,17.75,pending
+C10440,M1003,pharmacy,2026-02-23,Wagner-King Pharmacy,72603028801,20.0,18.0,pending
+C10441,M1047,pharmacy,2026-07-17,"Turner, Riggs and Roman Pharmacy",59148000813,511.15,460.04,paid
+C10442,M1047,pharmacy,2026-07-18,"Moran, Allen and Foster Pharmacy",17772010130,408.12,367.31,paid
+C10443,M1012,pharmacy,2026-01-31,Wagner-King Pharmacy,17772010130,364.97,328.47,paid
+C10444,M1004,pharmacy,2026-12-26,"Brewer, Bryant and Hickman Pharmacy",62332054505,243.93,219.54,paid
+C10445,M1017,pharmacy,2026-11-27,Moore-Bass Pharmacy,70710175706,291.57,262.41,pending
+C10446,M1010,pharmacy,2026-06-14,"Cunningham, Stewart and Green Pharmacy",65862075360,58.84,52.96,paid
+C10447,M1019,medical,2026-02-08,Patton-Jenkins Clinic,73721,293.03,263.73,denied
+C10448,M1067,medical,2026-10-28,"Wright, Garcia and Deleon Clinic",71046,82.74,74.47,pending
+C10449,M1030,pharmacy,2026-06-28,"Ferrell, Jones and Lewis Pharmacy",51991036060,68.79,61.91,paid
+C10450,M1053,medical,2026-09-16,Figueroa PLC Clinic,73721,280.97,252.87,denied
+C10451,M1063,pharmacy,2026-07-02,"Moran, Allen and Foster Pharmacy",72603028801,17.8,16.02,denied
+C10452,M1065,medical,2026-04-07,Dickson-Brady Clinic,93000,26.52,23.87,denied
+C10453,M1037,pharmacy,2026-10-29,"Brewer, Bryant and Hickman Pharmacy",51672211402,26.91,24.22,pending
+C10454,M1030,medical,2026-12-21,"Mckee, Gardner and Davenport Clinic",85025,10.81,9.73,denied
+C10455,M1010,pharmacy,2026-03-27,"Garcia, Humphrey and Baker Pharmacy",00002248480,16176.74,14559.07,denied
+C10456,M1067,pharmacy,2026-07-17,"Moran, Allen and Foster Pharmacy",72252052004,13106.86,11796.17,denied
+C10457,M1070,pharmacy,2026-05-17,"Turner, Riggs and Roman Pharmacy",64661065030,141.24,127.12,paid
+C10458,M1005,pharmacy,2026-11-30,Moore-Bass Pharmacy,00069131110,7027.92,6325.13,pending
+C10459,M1002,pharmacy,2026-07-02,"Ferrell, Jones and Lewis Pharmacy",72603081501,26.48,23.83,paid
+C10460,M1030,pharmacy,2026-11-14,Anderson-Bailey Pharmacy,00054449911,61.21,55.09,paid
+C10461,M1042,pharmacy,2026-11-09,Newton and Sons Pharmacy,51991036060,83.39,75.05,paid
+C10462,M1043,pharmacy,2026-04-08,"Turner, Riggs and Roman Pharmacy",72603028801,15.67,14.1,paid
+C10463,M1059,pharmacy,2026-10-13,"Garcia, Humphrey and Baker Pharmacy",00002248480,18136.07,16322.46,pending
+C10464,M1017,pharmacy,2026-05-28,Campbell-Clark Pharmacy,17772010130,437.71,393.94,paid
+C10465,M1004,pharmacy,2026-12-04,Moore-Bass Pharmacy,67877043630,97.45,87.7,paid
+C10466,M1025,pharmacy,2026-07-01,Campbell-Clark Pharmacy,00527258037,86.16,77.54,paid
+C10467,M1065,pharmacy,2026-10-24,"Ferrell, Jones and Lewis Pharmacy",68382060816,17.62,15.86,pending
+C10468,M1060,pharmacy,2026-04-10,"Turner, Riggs and Roman Pharmacy",43598085130,36.92,33.23,paid
+C10469,M1024,medical,2026-04-16,Dickson-Brady Clinic,85025,10.93,9.84,paid
+C10470,M1006,medical,2026-07-30,Johnson-Doyle Clinic,97110,45.32,40.79,paid
+C10471,M1047,pharmacy,2026-12-28,Campbell-Clark Pharmacy,00074707090,48.85,43.96,pending
+C10472,M1056,medical,2026-06-25,Hancock and Sons Clinic,85025,14.0,12.6,pending
+C10473,M1063,pharmacy,2026-02-20,"Brewer, Bryant and Hickman Pharmacy",67457042612,23.71,21.34,pending
+C10474,M1066,pharmacy,2026-07-13,Campbell-Clark Pharmacy,00006502804,688.81,619.93,paid
+C10475,M1054,medical,2026-05-03,Hancock and Sons Clinic,80053,17.11,15.4,paid
+C10476,M1023,pharmacy,2026-07-18,Harris-Walters Pharmacy,72603028801,17.66,15.89,denied
+C10477,M1010,pharmacy,2026-07-14,"Moran, Allen and Foster Pharmacy",72603081501,21.91,19.72,paid
+C10478,M1057,pharmacy,2026-06-12,"Ferrell, Jones and Lewis Pharmacy",00527258037,98.53,88.68,denied
+C10479,M1056,pharmacy,2026-04-24,"Brewer, Bryant and Hickman Pharmacy",00002150680,18030.31,16227.28,paid
+C10480,M1045,pharmacy,2026-03-07,Newton and Sons Pharmacy,00713080431,192.17,172.95,denied
+C10481,M1007,medical,2026-09-09,"Patterson, Smith and Jones Clinic",80053,17.99,16.19,paid
+C10482,M1046,medical,2026-07-25,"Tran, Jordan and Williams Clinic",99213,143.18,128.86,denied
+C10483,M1020,pharmacy,2026-03-23,"Garcia, Humphrey and Baker Pharmacy",70710147206,21.81,19.63,paid
+C10484,M1056,pharmacy,2026-10-07,"Smith, Montoya and Evans Pharmacy",70710175706,233.92,210.53,paid
+C10485,M1046,pharmacy,2026-01-12,Smith PLC Pharmacy,00069131110,6480.22,5832.2,paid
+C10486,M1004,pharmacy,2026-09-26,"Smith, Montoya and Evans Pharmacy",70710175706,251.79,226.61,denied
+C10487,M1047,pharmacy,2026-09-12,Moore-Bass Pharmacy,00069024230,271.87,244.68,paid
+C10488,M1073,pharmacy,2026-10-20,"Moran, Allen and Foster Pharmacy",00781528464,65.77,59.19,paid
+C10489,M1040,pharmacy,2026-05-18,Suarez LLC Pharmacy,42794001208,189.37,170.43,paid
+C10490,M1003,pharmacy,2026-08-27,"Moran, Allen and Foster Pharmacy",72603028801,16.73,15.06,paid
+C10491,M1071,pharmacy,2026-10-24,Suarez LLC Pharmacy,69238148503,90.41,81.37,paid
+C10492,M1057,pharmacy,2026-12-21,"Ferrell, Jones and Lewis Pharmacy",65862075360,55.65,50.08,paid
+C10493,M1062,medical,2026-06-27,"Patterson, Smith and Jones Clinic",80053,17.98,16.18,paid
+C10494,M1009,pharmacy,2026-01-10,Harris-Walters Pharmacy,16571076709,16.68,15.01,pending
+C10495,M1056,pharmacy,2026-06-29,Newton and Sons Pharmacy,00074707090,47.35,42.62,paid
+C10496,M1040,pharmacy,2026-08-01,Harris-Walters Pharmacy,31722089530,43.35,39.02,paid
+C10497,M1069,pharmacy,2026-11-11,"Turner, Riggs and Roman Pharmacy",16714086601,35.97,32.37,paid
+C10498,M1020,pharmacy,2026-11-12,Harris-Walters Pharmacy,72252052004,12832.09,11548.88,paid
+C10499,M1028,pharmacy,2026-06-07,"Turner, Riggs and Roman Pharmacy",31722024530,42.43,38.19,paid
+C20000,M1059,pharmacy,2026-08-23,"Ferrell, Jones and Lewis Pharmacy",16714086601,34.01,30.61,pending
+C20001,M1032,pharmacy,2026-07-10,"Garcia, Humphrey and Baker Pharmacy",64661065030,700.01,630.01,pending
+C20002,M1016,medical,2026-02-20,Walsh LLC Clinic,80053,14.75,13.28,denied
+C20003,M1021,pharmacy,2026-04-10,"Ferrell, Jones and Lewis Pharmacy",69097093498,104.82,94.34,paid
+C20004,M1009,pharmacy,2026-03-27,"Moran, Allen and Foster Pharmacy",55111065401,80.07,72.06,paid
+C20005,M1063,pharmacy,2026-12-28,"Garcia, Humphrey and Baker Pharmacy",66887000105,134.48,121.03,pending
+C20006,M1009,pharmacy,2026-01-10,Harris-Walters Pharmacy,16571076709,16.68,15.01,pending
+C20007,M1071,pharmacy,2026-08-24,Newton and Sons Pharmacy,16571076709,137.39,123.65,pending
+C20008,M1036,medical,2026-10-06,"Patterson, Smith and Jones Clinic",85025,10.92,9.83,pending
+C20009,M1075,pharmacy,2026-01-07,"Ferrell, Jones and Lewis Pharmacy",00781528464,62.7,56.43,denied
+C20010,M1025,pharmacy,2026-07-01,Campbell-Clark Pharmacy,00527258037,86.16,77.54,paid
+C20011,M1004,pharmacy,2026-12-26,"Brewer, Bryant and Hickman Pharmacy",62332054505,243.93,219.54,paid
+C20012,M1054,pharmacy,2026-09-20,Campbell-Clark Pharmacy,31722024530,40.57,36.51,denied
+C20013,M1079,pharmacy,2026-05-28,Wagner-King Pharmacy,69097093498,109.62,98.66,paid
+C20014,M1027,pharmacy,2026-04-12,Moore-Bass Pharmacy,31722030525,23.96,21.56,pending
