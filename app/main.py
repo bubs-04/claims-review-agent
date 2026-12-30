@@ -1,12 +1,13 @@
+from datetime import datetime
 from fastapi import FastAPI, HTTPException
 
-from app.database import ClaimRow, SessionLocal
+from app.database import AuditRow, ClaimRow, SessionLocal, init_db
 from app.explain import explain
 from app.rag import search_plan_rules
 from app.tools import compare_to_benchmark, find_duplicates, get_claim
 
 app = FastAPI(title="Unified Claims Review Agent")
-
+init_db()
 
 @app.get("/claims")
 def list_claims(limit: int = 20):
@@ -40,10 +41,22 @@ def review(claim_id: str):
 
     rules = search_plan_rules(" ".join(flags)) if flags else []
 
-    return {
-        "claim_id": claim_id,
-        "risk": "high" if flags else "low",
-        "flags": flags,
-        "explanation": explain(claim, flags, price, rules),
-        "citations": [r["title"] for r in rules],
+    result = {
+    "claim_id": claim_id,
+    "risk": "high" if flags else "low",
+    "flags": flags,
+    "explanation": explain(claim, flags, price, rules),
+    "citations": [r["title"] for r in rules],
     }
+
+    with SessionLocal() as session:
+        session.add(AuditRow(
+            timestamp=datetime.now().isoformat(timespec="seconds"),
+            claim_id=claim_id,
+            risk=result["risk"],
+            flags="; ".join(flags),
+            explanation=result["explanation"],
+        ))
+        session.commit()
+
+    return result
