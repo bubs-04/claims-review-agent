@@ -2,6 +2,7 @@ from fastapi import FastAPI, HTTPException
 
 from app.database import ClaimRow, SessionLocal
 from app.explain import explain
+from app.rag import search_plan_rules
 from app.tools import compare_to_benchmark, find_duplicates, get_claim
 
 app = FastAPI(title="Unified Claims Review Agent")
@@ -37,9 +38,12 @@ def review(claim_id: str):
     if price and price["benchmark_found"] and price["ratio"] > 2:
         flags.append(f"Billed {price['ratio']} times the benchmark price")
 
+    rules = search_plan_rules(" ".join(flags)) if flags else []
+
     return {
         "claim_id": claim_id,
         "risk": "high" if flags else "low",
         "flags": flags,
-        "explanation": explain(claim, flags, price),
+        "explanation": explain(claim, flags, price, rules),
+        "citations": [r["title"] for r in rules],
     }
