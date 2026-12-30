@@ -34,6 +34,6 @@ with right:
             st.success("Risk: LOW")
         for flag in result["flags"]:
             st.warning(flag)
-        st.info(result["explanation"])
+        st.info(result["explanation"].replace("$", "\\$"))
     else:
         st.write("Choose a claim and click the button.")
