@@ -1,0 +1,43 @@
+from fastapi import FastAPI, HTTPException
+
+from app.database import ClaimRow, SessionLocal
+from app.tools import compare_to_benchmark, find_duplicates, get_claim
+
+app = FastAPI(title="Unified Claims Review Agent")
+
+
+@app.get("/claims")
+def list_claims(limit: int = 20):
+    with SessionLocal() as session:
+        rows = session.query(ClaimRow).limit(limit).all()
+        return [r.claim_id for r in rows]
+
+
+@app.get("/claims/{claim_id}")
+def read_claim(claim_id: str):
+    claim = get_claim(claim_id)
+    if claim is None:
+        raise HTTPException(status_code=404, detail="Claim not found")
+    return claim
+
+
+@app.post("/review/{claim_id}")
+def review(claim_id: str):
+    claim = get_claim(claim_id)
+    if claim is None:
+        raise HTTPException(status_code=404, detail="Claim not found")
+
+    flags = []
+    duplicates = find_duplicates(claim_id)
+    if duplicates:
+        flags.append("Possible duplicate of " + ", ".join(duplicates))
+
+    price = compare_to_benchmark(claim_id)
+    if price and price["benchmark_found"] and price["ratio"] > 2:
+        flags.append(f"Billed {price['ratio']} times the benchmark price")
+
+    return {
+        "claim_id": claim_id,
+        "risk": "high" if flags else "low",
+        "flags": flags,
+    }
