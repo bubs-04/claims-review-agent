@@ -1,6 +1,7 @@
 from fastapi import FastAPI, HTTPException
 
 from app.database import ClaimRow, SessionLocal
+from app.explain import explain
 from app.tools import compare_to_benchmark, find_duplicates, get_claim
 
 app = FastAPI(title="Unified Claims Review Agent")
@@ -40,4 +41,5 @@ def review(claim_id: str):
         "claim_id": claim_id,
         "risk": "high" if flags else "low",
         "flags": flags,
+        "explanation": explain(claim, flags, price),
     }
