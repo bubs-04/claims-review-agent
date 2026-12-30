@@ -39,7 +39,20 @@ python scripts/load_data.py
 5. Start the dashboard: `streamlit run app/dashboard.py`
 6. Run tests: `python -m pytest`
 
+## Results
+Checked against the 30 planted problems in 515 synthetic claims:
+- Duplicates: 15 of 15 caught
+- Overpriced: 15 of 15 caught
+
+Planted problems are obvious by design, so this shows the pipeline works, not that it would catch subtle real-world fraud. Run `python scripts/evaluate.py` to reproduce.
+
+## Plan rules and audit
+- Retrieval (RAG) finds the relevant plan rule sections and the explanation cites them.
+- Every review is written to an audit log table.
+- See docs/RISKS.md for privacy and responsible AI notes.
+
 ## Limitations and next steps
-- Retrieval over plan documents (RAG) is not built yet.
-- Rules are simple thresholds; real systems need richer logic.
-- No authentication or audit log yet.
+- Risk rules are simple thresholds.
+- The rulebook is small and synthetic.
+- No authentication yet.
+- Explanation quality is not scored automatically.
