@@ -35,5 +35,7 @@ with right:
         for flag in result["flags"]:
             st.warning(flag)
         st.info(result["explanation"].replace("$", "\\$"))
+        if result["citations"]:
+            st.caption("Plan rules used: " + ", ".join(result["citations"]))
     else:
         st.write("Choose a claim and click the button.")
